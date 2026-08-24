@@ -5,7 +5,7 @@ channels:
   - conda-forge
 dependencies:
   - cachetools=4.2.2
-  - cassandra-driver=3.25.0
+  - cassandra-driver=3.29.0
   - concurrent-log-handler
   - flask=2.2.2
   - geoalchemy2=0.14.2
