@@ -4,16 +4,16 @@ channels:
   - ooi
   - conda-forge
 dependencies:
-  - cachetools=7.1.7
-  - cassandra-driver=3.29.0
+  - cachetools=4.2.2
+  - cassandra-driver=3.29.1
   - concurrent-log-handler
   - flask=2.2.2
   - geoalchemy2=0.14.2
   - geojson=2.5.0
   - gsw=3.6.17
-  - gunicorn=22.0.0
+  - gunicorn=20.1.0
   - ion-functions=2.5.7
-  - ioos-qc==2.3.0
+  - ioos_qc_py2=0.2.2
   - jinja2=3.1.2
   - msgpack-python=1.0.3
   - netcdf4=1.6.2
