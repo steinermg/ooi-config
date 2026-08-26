@@ -11,7 +11,7 @@ dependencies:
   - geoalchemy2=0.14.2
   - geojson=2.5.0
   - gsw=3.6.17
-  - gunicorn=20.1.0
+  - gunicorn=22.0.0
   - ion-functions=2.5.7
   - ioos_qc_py2=0.2.2
   - jinja2=3.1.2
